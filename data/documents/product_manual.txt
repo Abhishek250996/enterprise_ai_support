@@ -1,0 +1,63 @@
+PRODUCT USER MANUAL
+Product Name: AeroPure Smart Air Purifier (Model: AP-300X)
+Brand: NovaCart Home Appliances
+
+1. PRODUCT OVERVIEW
+Thank you for choosing the AeroPure Smart Air Purifier AP-300X. Equipped with a 3-stage True HEPA H13 filtration system, real-time PM2.5 laser sensor, and Wi-Fi smart app control, the AP-300X is engineered to purify indoor spaces up to 450 sq. ft. efficiently and quietly.
+
+2. WHAT'S IN THE BOX
+- 1 x AeroPure AP-300X Main Unit
+- 1 x 3-in-1 Pre-installed True HEPA H13 Composite Filter (sealed in protective plastic bag)
+- 1 x Power Adapter (Input: 100-240V AC, 50/60Hz; Output: 24V DC, 1.5A)
+- 1 x User Manual & Warranty Card
+
+3. TECHNICAL SPECIFICATIONS
+- Model Number: AP-300X
+- Coverage Area: Up to 450 sq. ft. (42 sq. meters)
+- CADR (Clean Air Delivery Rate): 320 m3/h
+- Filtration Stages: Pre-Filter + True HEPA H13 Filter + Activated Carbon Filter
+- Noise Level: 22 dB (Sleep Mode) to 52 dB (Turbo Mode)
+- Rated Power Consumption: 35W
+- Dimensions: 240 mm x 240 mm x 480 mm
+- Net Weight: 4.2 kg
+- Connectivity: 2.4 GHz Wi-Fi (802.11 b/g/n)
+
+4. SAFETY PRECAUTIONS
+- Always remove the plastic packaging from the internal filter before turning on the unit for the first time.
+- Place the purifier on a flat, dry surface at least 30 cm away from walls, curtains, or furniture to allow unobstructed airflow.
+- Do not block the air inlet grille or top air outlet vent.
+- Unplug the power adapter before cleaning, moving, or replacing the filter.
+- Keep away from water, bathrooms, humid environments, and open flames.
+
+5. GETTING STARTED & SETUP
+Step 1: Place the purifier upside down on a soft cloth and twist the base cover counter-clockwise to unlock.
+Step 2: Pull out the composite filter and remove its protective plastic wrapper.
+Step 3: Reinsert the unwrapped filter, align the base cover, and twist clockwise until it clicks firmly into place.
+Step 4: Place the unit upright, connect the power adapter to the DC port at the rear, and plug it into a wall socket.
+Step 5: Press the Power button on the top touch panel. The LED ring will cycle through colors for 15 seconds while calibrating the PM2.5 air quality sensor.
+
+6. CONTROL PANEL & OPERATING MODES
+- Power Button: Tap once to turn ON or OFF. Press and hold for 5 seconds to reset Wi-Fi pairing.
+- Fan Speed Button: Cycles through Speed 1 (Low), Speed 2 (Medium), Speed 3 (High), and Turbo.
+- Auto Mode: Automatically adjusts fan speed based on real-time PM2.5 readings:
+  * Blue Ring (PM2.5: 0–35 ug/m3): Excellent Air Quality -> Runs at Speed 1.
+  * Green Ring (PM2.5: 36–75 ug/m3): Moderate Air Quality -> Runs at Speed 2.
+  * Amber Ring (PM2.5: 76–150 ug/m3): Poor Air Quality -> Runs at Speed 3.
+  * Red Ring (PM2.5: >150 ug/m3): Severe Air Quality -> Runs at Turbo Speed.
+- Sleep Mode: Dims all display lights and runs the fan at ultra-quiet 22 dB.
+- Timer Button: Set automatic shut-off for 2H, 4H, 8H, or 12H.
+- Child Lock: Press and hold the Timer button for 3 seconds to lock/unlock touch controls.
+
+7. MAINTENANCE & FILTER REPLACEMENT
+- Pre-Filter Cleaning: Vacuum or wipe the outer mesh of the filter every 2 to 4 weeks to remove dust and pet hair. Do not wash the HEPA filter with water.
+- Filter Replacement: Replace the composite filter every 2,500 operating hours (approximately 6 to 8 months) or when the Filter Reset indicator blinks red.
+- After installing a new filter, press and hold the Filter Reset button for 3 seconds until you hear a beep to reset the filter timer.
+
+8. TROUBLESHOOTING
+- Unit does not turn on: Ensure the power adapter is securely plugged in and the base cover is locked properly (safety switch engaged).
+- Weak airflow or unusual odor: Check if the plastic bag was removed from the filter, or replace a saturated carbon filter.
+- Wi-Fi fails to connect: Ensure your router is broadcasting a 2.4 GHz network (5 GHz is not supported) and reset Wi-Fi by holding the Power button for 5 seconds.
+
+9. WARRANTY & SUPPORT
+The AeroPure AP-300X carries a 1-year limited manufacturer warranty covering motor and electronic defects from the date of purchase. Filters are consumables and excluded from warranty.
+- Customer Care: support@novacart.example.com | +91-1800-123-4567
