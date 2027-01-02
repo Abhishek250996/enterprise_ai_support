@@ -1,0 +1,21 @@
+ticket_id,customer_ticket,category,priority,resolution_hours
+1,My order has not arrived,Delivery,High,24
+2,Refund not received,Refund,Medium,12
+3,Payment failed,Payment,High,8
+4,Login is not working,Account,Low,4
+5,Product arrived damaged,Product,High,18
+6,Where is my delivery,Delivery,Medium,20
+7,Please process my refund,Refund,Medium,10
+8,Unable to login,Account,Low,3
+9,Money deducted but order failed,Payment,High,6
+10,Received broken product,Product,High,16
+11,Order delivery is delayed,Delivery,High,22
+12,Refund is still pending,Refund,Medium,14
+13,Payment transaction failed,Payment,High,7
+14,Cannot access my account,Account,Low,5
+15,Product quality is poor,Product,Medium,12
+16,Package not delivered,Delivery,High,26
+17,Refund amount not credited,Refund,Medium,15
+18,Login password not working,Account,Low,4
+19,Payment deducted twice,Payment,High,9
+20,Received damaged item,Product,High,19

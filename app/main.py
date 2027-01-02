@@ -1,7 +1,7 @@
 
 from ticket_processor import process_ticket
 from ai_client import generate_support_response
-
+from database import insert_db,get_all_tickets
 
 def run_support_system():
 
@@ -17,13 +17,24 @@ def run_support_system():
     print("\nProcessed Ticket:")
     print(processed_ticket)
 
-    # Step 2: Generate AI response using Gemini
+    # Step 2: Save ticket in SQLite
+    insert_db(processed_ticket)
+
+
+    # Step 3: Generate AI response using Gemini
     print("\nGenerating AI response...")
 
     ai_response = generate_support_response(processed_ticket)
 
     print("\n===== AI GENERATED RESPONSE =====")
     print(ai_response)
+
+    # Step 4: Get all tickets
+    print("\n===== ALL SAVED TICKETS =====")
+
+    tickets = get_all_tickets()
+    for ticket in tickets:
+        print(ticket)
 
 
 if __name__ == "__main__":
